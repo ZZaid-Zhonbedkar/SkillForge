@@ -1,0 +1,2 @@
+{% extends "layout.html" %}
+{% block content %}<h1>Commits</h1><p class="text-secondary"><a href="/repo/{{ repo['username'] }}/{{ repo['name'] }}">{{ repo['username'] }}/{{ repo['name'] }}</a></p>{% for commit in commits %}<article class="card p-3 mb-3 d-flex flex-row justify-content-between"><span>{{ commit['message'] }}</span><small class="text-secondary">{{ commit['created_at'][:19] }}</small></article>{% else %}<p class="text-secondary">No commits yet.</p>{% endfor %}{% endblock %}

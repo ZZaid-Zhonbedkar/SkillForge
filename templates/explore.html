@@ -1,0 +1,2 @@
+{% extends "layout.html" %}
+{% block content %}<h1>Explore</h1>{% if q %}<p class="text-secondary">Results for “{{ q }}”</p>{% endif %}<div class="sf-grid">{% for repo in repos %}<article class="card p-4"><h2 class="h5"><a href="/repo/{{ repo['username'] }}/{{ repo['name'] }}">{{ repo['username'] }}/{{ repo['name'] }}</a></h2><p class="text-secondary mb-0">{{ repo['description'] }}</p></article>{% else %}<p class="text-secondary">No repositories found.</p>{% endfor %}</div>{% endblock %}

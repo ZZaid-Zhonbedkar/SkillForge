@@ -1,0 +1,2 @@
+{% extends "layout.html" %}
+{% block content %}<div class="card p-4 mx-auto" style="max-width: 520px"><h1>Login</h1><form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input class="form-control bg-dark text-white border-secondary mb-3" name="username" placeholder="Username" required><input class="form-control bg-dark text-white border-secondary mb-3" name="password" type="password" placeholder="Password" required><button class="btn btn-primary">Sign in</button></form></div>{% endblock %}
